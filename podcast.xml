@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Kits4Beats</title>
+    <title>Kits4Beats — Free VST Plugins, Samples and Presets for Music Producers</title>
     <link>https://kits4beats.app/</link>
     <language>en</language>
-    <description>Free VST plugins, samples, presets and guides for music producers on Mac and Windows.</description>
+    <description>Free VST plugins, samples, presets, drum kits and DAWs for music producers on Mac and Windows. Kits4Beats helps bedroom producers find the right sounds fast — free drum kits, sample packs, presets and hands-on guides for trap, house, lo-fi and drill. Every episode shares practical production tips and free sounds you can use in your next track.</description>
     <managingEditor>artistapirataapp@gmail.com (Kits4Beats)</managingEditor>
     <itunes:author>Kits4Beats</itunes:author>
-    <itunes:summary>Free VST plugins, samples, presets and guides for music producers on Mac and Windows.</itunes:summary>
+    <itunes:summary>Free VST plugins, samples, presets, drum kits and DAWs for music producers on Mac and Windows. Kits4Beats helps bedroom producers find the right sounds fast — free drum kits, sample packs, presets and hands-on guides for trap, house, lo-fi and drill. Every episode shares practical production tips and free sounds you can use in your next track.</itunes:summary>
     <itunes:owner>
       <itunes:name>Kits4Beats</itunes:name>
       <itunes:email>artistapirataapp@gmail.com</itunes:email>
@@ -19,7 +19,7 @@
     <atom:link href="https://kits4beats.github.io/kits4beats-links/podcast.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Welcome to Kits4Beats — Free Bass One-Shots for Your Next Beat</title>
-      <description>Thomas and Jordan introduce Kits4Beats: free drum kits, samples, presets and VSTs for Mac and Windows, plus ten original bass one-shots you can download free.</description>
+      <description>Thomas and Jordan introduce Kits4Beats — free drum kits, sample packs, presets, VST plugins and DAWs for music producers on Mac and Windows. In this episode: ten original bass one-shots, six 808-style sounds and four clean sub bass notes, synthesized from scratch and free to download on Patreon. Plus how to pick, pitch and mix one-shots, free VSTs like Surge XT and Valhalla Supermassive, and a look at our other sites — artistapirata.app, pccrackbox.com, ziperto.app, mawtoload.app and kits4beats.pro. Hear four of the samples at the end of the episode.</description>
       <link>https://kits4beats.app/</link>
       <guid isPermaLink="true">https://kits4beats.github.io/kits4beats-links/episode-1.mp3</guid>
       <pubDate>Tue, 01 Dec 2026 05:37:27 GMT</pubDate>
